@@ -1,4 +1,4 @@
-# Chess Pieces
+## Chess Pieces
 ### Pawn
 * Can move forward 1 space
 * If at starting position, can move forward 1 or 2 spaces
@@ -30,4 +30,7 @@
 ### En Passant
 * If an enemy pawn has not shifted from start and decides to move 2 spaces forward in order to "escape" being captured by your pawn if it were to move 1 space forward, then you may move your pawn diagonally one to capture the enemy pawn "in passing"
 
-
+## Constant Conditions
+* If your King is in check, you must make some move that stops your King from being in check
+* If your intended move will result in your King being in check at the end of your move, then it is an invalid move
+* AKA you cannot end your turn with your King in check
